@@ -1,1 +1,11 @@
-{"version":4,"routes":{"/projects/hardware-hub":{},"/projects/smart-tv-kiosk":{},"/projects/network-infrastructure":{},"/projects/qbox-pickpocket":{},"/projects/supportdesk-app":{},"/projects/time-calculator":{}},"dynamicRoutes":{"/projects/[id]":{"dataRoute":null,"dataRouteRegex":null,"fallback":null,"fallbackRevalidate":false,"fallbackSourceRoute":"/projects/[id]","routeRegex":"^\\/projects\\/([^/]+?)(?:\\/)?$","allowHeader":[]}},"notFoundRoutes":[],"preview":{"previewModeId":"5082525537e777328987cd20ffba379e","previewModeSigningKey":"ea42b440b912552decee3d8403ed53fa22dce90d57c3ec0301ddc452b1a76295","previewModeEncryptionKey":"deb2578b26cb6b41cb54349ac99ee15eafe25e62b87fe772adb5535115f0b8ea"}}
+{
+  "version": 4,
+  "routes": {},
+  "dynamicRoutes": {},
+  "notFoundRoutes": [],
+  "preview": {
+    "previewModeId": "02f9bcc6d9c733453aad1e090bbf117d",
+    "previewModeSigningKey": "d1686da402a8bb901aae9d145872945e1d3a7e382e022420e120e3763f42085f",
+    "previewModeEncryptionKey": "041b3b87ff81c89a841a5a742cb644b1f1e801f240a0186398a3063a3c0c99e0"
+  }
+}

@@ -4,7 +4,11 @@ import Footer from "@/components/Footer";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Jusuf Skopljak • Software Developer",
+  metadataBase: new URL("https://skopljak.net"),
+  title: {
+    default: "Jusuf Skopljak | Software Developer",
+    template: "%s | Jusuf Skopljak",
+  },
   description:
     "Portfolio Jusufa Skopljaka — Software Developer & Hardware Engineer iz Zenice, Bosna i Hercegovina. Projekti iz oblasti web developmenta, mrežne infrastrukture i softverskih rješenja.",
   keywords: [
@@ -19,6 +23,26 @@ export const metadata: Metadata = {
     "Cisco Network",
   ],
   authors: [{ name: "Jusuf Skopljak" }],
+  alternates: { canonical: "/" },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: "Jusuf Skopljak | Software Developer",
+    description:
+      "Software Developer & Hardware Engineer iz Zenice, Bosna i Hercegovina. Portfolio sa projektima iz web developmenta, mrežne infrastrukture i softverskih rješenja.",
+    url: "https://skopljak.net",
+    siteName: "Jusuf Skopljak",
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Jusuf Skopljak | Software Developer",
+    description:
+      "Portfolio i inženjerski profil Jusufa Skopljaka — web development, mrežna infrastruktura i softverska rješenja.",
+  },
 };
 
 export default function RootLayout({

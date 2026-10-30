@@ -30,6 +30,7 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
   return {
     title: `${project.title} | Jusuf Skopljak - Software Developer`,
     description: project.shortDescription || project.description,
+    alternates: { canonical: `/projects/${id}` },
   };
 }
 

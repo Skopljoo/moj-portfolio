@@ -9,6 +9,7 @@ export default function ContactForm() {
     email: "",
     subject: "",
     message: "",
+    website: "",
   });
 
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -61,8 +62,13 @@ ${formData.message || "(Ovdje unesite vašu poruku)"}
     setErrorMessage("");
     setActivationNotice(false);
 
+    if (formData.website.trim()) {
+      setStatus("success");
+      return;
+    }
+
     try {
-      // Step 1: Send to /api/contact route
+      // Step 1: Send to /api/contact route (SMTP primary, server FormSubmit secondary)
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: {
@@ -81,36 +87,53 @@ ${formData.message || "(Ovdje unesite vašu poruku)"}
         return;
       }
 
-      // Step 2: Direct fallback to FormSubmit AJAX endpoint if API route is not available
-      const directResponse = await fetch(`https://formsubmit.co/ajax/${myEmail}`, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          name: formData.name,
-          email: formData.email,
-          _subject: formData.subject || `Nova poruka od: ${formData.name}`,
-          message: formData.message,
-        }),
-      });
+      // Step 2: Direct browser fallback to FormSubmit AJAX endpoint
+      // FormSubmit/Cloudflare often blocks server-to-server Node.js requests when SMTP is not configured,
+      // whereas browser fetch passes Origin/User-Agent checks cleanly.
+      if (data.fallback || !response.ok) {
+        const directResponse = await fetch(`https://formsubmit.co/ajax/${myEmail}`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({
+            name: formData.name.trim(),
+            email: formData.email.trim(),
+            _subject:
+              formData.subject.trim() || `Nova poruka sa portfolija od: ${formData.name.trim()}`,
+            message: formData.message.trim(),
+            _template: "table",
+            _captcha: "false",
+          }),
+        });
 
-      const directData = await directResponse.json().catch(() => ({}));
+        const directData = await directResponse.json().catch(() => ({}));
+        const directNeedsActivation =
+          typeof directData.message === "string" &&
+          (directData.message.toLowerCase().includes("activation") ||
+            directData.message.toLowerCase().includes("activate"));
+        const isDirectSuccess =
+          directData.success === "true" ||
+          directData.success === true ||
+          directNeedsActivation;
 
-      if (directResponse.ok || directData.success === "true" || directData.message?.includes("Activation")) {
-        setStatus("success");
-        if (directData.message?.includes("Activation")) {
-          setActivationNotice(true);
+        if (directResponse.ok && isDirectSuccess) {
+          setStatus("success");
+          if (directNeedsActivation) {
+            setActivationNotice(true);
+          }
+          return;
         }
-      } else {
-        throw new Error(directData.message || "Slanje nije uspjelo.");
       }
+
+      throw new Error(data.error || data.message || "Slanje nije uspjelo.");
     } catch (err: any) {
       console.warn("Greška prilikom slanja:", err);
       setStatus("error");
       setErrorMessage(
-        "Automatsko slanje nije uspjelo. Kliknite na 'Otvori u svom email klijentu' ispod kako biste poslali poruku direktno."
+        err?.message ||
+          "Automatsko slanje nije uspjelo. Kliknite na 'Otvori u svom email klijentu' ispod kako biste poslali poruku direktno."
       );
     }
   };
@@ -216,7 +239,7 @@ ${formData.message || "(Ovdje unesite vašu poruku)"}
                 type="button"
                 onClick={() => {
                   setStatus("idle");
-                  setFormData({ name: "", email: "", subject: "", message: "" });
+                  setFormData({ name: "", email: "", subject: "", message: "", website: "" });
                 }}
                 className="text-xs text-zinc-400 hover:text-white px-4 py-2.5"
               >
@@ -226,6 +249,21 @@ ${formData.message || "(Ovdje unesite vašu poruku)"}
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="space-y-4">
+            <div
+              aria-hidden="true"
+              className="absolute left-[-10000px] top-auto h-px w-px overflow-hidden"
+            >
+              <label htmlFor="contact-website">Website</label>
+              <input
+                id="contact-website"
+                name="website"
+                type="text"
+                tabIndex={-1}
+                autoComplete="off"
+                value={formData.website}
+                onChange={(e) => setFormData({ ...formData, website: e.target.value })}
+              />
+            </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label className="block text-xs font-medium text-zinc-300 mb-1.5">

@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   title: "Jusuf Skopljak | Software & Hardware Engineer",
   description:
     "Portfolio i inženjerski profil Jusufa Skopljaka – Full-stack web razvoj, mrežna infrastruktura i ugrađeni sistemi.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

@@ -1,9 +1,17 @@
 import Link from "next/link";
 import Image from "next/image";
+import type { Metadata } from "next";
 import { ArrowDown, Mail, Terminal, Cpu, Network, Sparkles, MapPin } from "lucide-react";
 import projectsData from "@/data/projects.json";
 import ProjectCard from "@/components/ProjectCard";
 import ContactForm from "@/components/ContactForm";
+
+export const metadata: Metadata = {
+  title: "Jusuf Skopljak | Software Developer",
+  description:
+    "Jusuf Skopljak — Software Developer i Hardware Engineer iz Zenice. Portfolio sa web aplikacijama, mrežnim sistemima i IT projektima.",
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (
@@ -19,9 +27,9 @@ export default function Home() {
 
           {/* Heading */}
           <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold text-white tracking-tight leading-[1.1]">
-            Software  <br />
+            <span className="block">Jusuf Skopljak</span>
             <span className="bg-gradient-to-r from-white via-zinc-200 to-[#9cb589] bg-clip-text text-transparent">
-              Developer
+              Software Developer
             </span>
           </h1>
 
