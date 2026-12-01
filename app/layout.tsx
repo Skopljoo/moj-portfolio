@@ -10,17 +10,16 @@ export const metadata: Metadata = {
     template: "%s | Jusuf Skopljak",
   },
   description:
-    "Portfolio Jusufa Skopljaka — Software Developer & Hardware Engineer iz Zenice, Bosna i Hercegovina. Projekti iz oblasti web developmenta, mrežne infrastrukture i softverskih rješenja.",
+    "Portfolio Jusufa Skopljaka, Software Developer iz Zenice, Bosna i Hercegovina. Web stranice, aplikacije, SEO optimizacija i softverska rješenja.",
   keywords: [
     "Jusuf Skopljak",
     "Software Developer",
-    "Hardware Engineer",
     "Zenica",
     "Web Development",
     "Next.js",
     "React",
     "C#",
-    "Cisco Network",
+    "SEO",
   ],
   authors: [{ name: "Jusuf Skopljak" }],
   alternates: { canonical: "/" },
@@ -31,17 +30,17 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Jusuf Skopljak | Software Developer",
     description:
-      "Software Developer & Hardware Engineer iz Zenice, Bosna i Hercegovina. Portfolio sa projektima iz web developmenta, mrežne infrastrukture i softverskih rješenja.",
+      "Software Developer iz Zenice, Bosna i Hercegovina. Portfolio sa projektima iz web razvoja, SEO optimizacije i softverskih rješenja.",
     url: "https://skopljak.net",
     siteName: "Jusuf Skopljak",
-    locale: "en_US",
+    locale: "bs_BA",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Jusuf Skopljak | Software Developer",
     description:
-      "Portfolio i inženjerski profil Jusufa Skopljaka — web development, mrežna infrastruktura i softverska rješenja.",
+      "Portfolio Jusufa Skopljaka: web razvoj, SEO optimizacija i softverska rješenja.",
   },
 };
 

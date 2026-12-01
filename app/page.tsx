@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
-import { ArrowDown, Mail, Terminal, Cpu, Network, Sparkles, MapPin } from "lucide-react";
+import { ArrowDown, Mail, Terminal, Cpu, Globe, Sparkles, MapPin } from "lucide-react";
 import projectsData from "@/data/projects.json";
 import ProjectCard from "@/components/ProjectCard";
 import ContactForm from "@/components/ContactForm";
@@ -9,7 +9,7 @@ import ContactForm from "@/components/ContactForm";
 export const metadata: Metadata = {
   title: "Jusuf Skopljak | Software Developer",
   description:
-    "Jusuf Skopljak — Software Developer i Hardware Engineer iz Zenice. Portfolio sa web aplikacijama, mrežnim sistemima i IT projektima.",
+    "Jusuf Skopljak, Software Developer iz Zenice. Portfolio sa web stranicama, web aplikacijama i IT projektima.",
   alternates: { canonical: "/" },
 };
 
@@ -22,9 +22,6 @@ export default function Home() {
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[300px] bg-[#3a492f]/20 blur-[130px] rounded-full pointer-events-none" />
 
         <div className="max-w-4xl mx-auto text-center space-y-6 relative z-10">
-          {/* USER REQUIREMENT: Above 'Software & Hardware Engineer', put 'SOFTWARE DEVELOPER' */}
-
-
           {/* Heading */}
           <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold text-white tracking-tight leading-[1.1]">
             <span className="block">Jusuf Skopljak</span>
@@ -35,7 +32,7 @@ export default function Home() {
 
           {/* Subtitle with strictly Zenica location */}
           <p className="text-zinc-400 text-base sm:text-lg md:text-xl max-w-2xl mx-auto leading-relaxed font-light">
-            Pozdrav, ja sam <strong className="text-white font-semibold">Jusuf Skopljak</strong>. Bavim se razvojem modernih web aplikacija, skalabilnih IT sistema, automatizaciju i mrežnu infrastrukturu.
+            Pozdrav, ja sam <strong className="text-white font-semibold">Jusuf Skopljak</strong>. Bavim se razvojem modernih web stranica, web aplikacija, SEO optimizacijom i održavanjem IT sistema.
           </p>
 
           {/* Location Badge */}
@@ -81,7 +78,7 @@ export default function Home() {
             <div className="p-4 rounded-xl bg-zinc-900/40 border border-zinc-800/70 space-y-1">
               <div className="flex items-center gap-2 text-white text-xs font-mono font-semibold">
                 <Terminal size={14} className="text-[#8ea47c]" />
-                <span>Web & App Razvoj</span>
+                <span>Web i App Razvoj</span>
               </div>
               <p className="text-zinc-400 text-xs leading-relaxed font-light">
                 React, Next.js, TypeScript, C# .NET i responzivni interfejsi.
@@ -90,21 +87,21 @@ export default function Home() {
 
             <div className="p-4 rounded-xl bg-zinc-900/40 border border-zinc-800/70 space-y-1">
               <div className="flex items-center gap-2 text-white text-xs font-mono font-semibold">
-                <Network size={14} className="text-[#8ea47c]" />
-                <span>Mrežni Inženjering</span>
+                <Globe size={14} className="text-[#8ea47c]" />
+                <span>SEO i Optimizacija</span>
               </div>
               <p className="text-zinc-400 text-xs leading-relaxed font-light">
-                Cisco rješenja, VLAN segmentacija, OSPF rutiranje i sigurnost.
+                Tehnički SEO, Google Search Console, Google Analytics i ubrzanje stranica.
               </p>
             </div>
 
             <div className="p-4 rounded-xl bg-zinc-900/40 border border-zinc-800/70 space-y-1">
               <div className="flex items-center gap-2 text-white text-xs font-mono font-semibold">
                 <Cpu size={14} className="text-[#8ea47c]" />
-                <span>Hardver & IoT</span>
+                <span>Hardver i IoT</span>
               </div>
               <p className="text-zinc-400 text-xs leading-relaxed font-light">
-                PC arhitektura, IoT displeji, digital signage i dijagnostika.
+                PC arhitektura, IoT displeji, digital signage i dijagnostika sistema.
               </p>
             </div>
           </div>
@@ -122,7 +119,7 @@ export default function Home() {
             Izdvojeni Projekti
           </h2>
           <p className="text-zinc-400 text-sm sm:text-base max-w-2xl font-light">
-            Kliknite na bilo koji projekat da biste otvorili njegovu stranicu, pregledali višestruke slike u galeriji, detaljan kod i saradnike.
+            Pregled realizovanih web stranica i softverskih projekata. Kliknite na projekat za više detalja ili direktno otvorite live stranicu.
           </p>
         </div>
 
@@ -149,13 +146,13 @@ export default function Home() {
 
           <div className="space-y-3 flex-1 text-center md:text-left">
             <div className="text-xs font-mono text-[#9cb589] uppercase tracking-wider">
-              Biografija & Vještine
+              Biografija i Vještine
             </div>
             <h3 className="text-2xl font-bold text-white">
               Upoznajte me bolje
             </h3>
             <p className="text-zinc-400 text-sm leading-relaxed font-light max-w-xl">
-              Student i inženjer iz Zenice sa praktičnim iskustvom u softverskom inženjeringu, Cisco mrežama i razvoju korisnih alata za poslovne i privatne korisnike.
+              Student softverskog inženjerstva iz Zenice sa praktičnim iskustvom u web razvoju, SEO optimizaciji i održavanju poslovnih IT sistema.
             </p>
           </div>
 
@@ -179,10 +176,10 @@ export default function Home() {
             <span>Povežimo se</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            Kontakt & Saradnja
+            Kontakt i Saradnja
           </h2>
           <p className="text-zinc-400 text-sm sm:text-base font-light">
-            Dostupan za nove projekte, softverski razvoj i tehničke konsultacije u Zenici ili na daljinu.
+            Dostupan za nove projekte, web razvoj i tehničke konsultacije u Zenici ili na daljinu.
           </p>
         </div>
 

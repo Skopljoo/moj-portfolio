@@ -140,7 +140,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             href={`/projects/${project.id}`}
             className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-white bg-[#3a492f] hover:bg-[#4a5c3d] px-3.5 py-2 rounded-lg transition-colors shadow-sm"
           >
-            <span>Pogledaj Detalje & Slike</span>
+            <span>Pogledaj Detalje</span>
             <ArrowRight size={13} />
           </Link>
 
@@ -171,7 +171,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
               className="flex items-center gap-1.5 text-xs font-semibold text-emerald-300 bg-emerald-950/60 hover:bg-emerald-900/60 border border-emerald-800/60 px-3 py-2 rounded-lg transition-colors"
             >
               <ExternalLink size={13} />
-              <span>Live Demo</span>
+              <span>Posjeti Stranicu</span>
             </a>
           )}
         </div>

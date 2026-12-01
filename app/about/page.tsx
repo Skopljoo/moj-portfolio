@@ -11,9 +11,9 @@ import {
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Jusuf Skopljak | Software & Hardware Engineer",
+  title: "Jusuf Skopljak | Software Developer",
   description:
-    "Portfolio i inženjerski profil Jusufa Skopljaka – Full-stack web razvoj, mrežna infrastruktura i ugrađeni sistemi.",
+    "Portfolio i profil Jusufa Skopljaka. Web razvoj, SEO optimizacija, analitika i IT sistemi.",
   alternates: { canonical: "/about" },
 };
 
@@ -45,8 +45,7 @@ export default function AboutPage() {
             O Meni
           </h1>
           <p className="text-zinc-400 text-sm md:text-base font-light max-w-2xl">
-            Kompletan pregled profesionalnog iskustva, akademskog usmjerenja,
-            tehničkih kompetencija i realizovanih inženjerskih projekata.
+            Pregled radnog iskustva, obrazovanja, vještina i realizovanih projekata.
           </p>
         </div>
 
@@ -71,7 +70,7 @@ export default function AboutPage() {
                   Jusuf Skopljak
                 </h2>
                 <p className="text-base md:text-lg font-medium text-[#dce7d1] tracking-wide">
-                  Software &amp; Developer
+                  Software Developer
                 </p>
                 <div className="pt-2 space-y-1.5 text-xs md:text-sm text-[#e8f0df]">
                   <a
@@ -160,17 +159,14 @@ export default function AboutPage() {
                 </h3>
                 <p className="text-xs md:text-sm text-zinc-600 leading-relaxed font-normal text-justify">
                   Student softverskog inženjerstva na Politehničkom fakultetu
-                  Univerziteta u Zenici i IT stručnjak zaposlen u kompaniji Almy
-                  d.o.o. Nosilac prvog mjesta na međunarodnom takmičenju
-                  &quot;Poslovni izazov Zapadnog Balkana 2024&quot; u Poreču, kao
-                  i prvog mjesta na državnom STEM takmičenju &quot;Škola
+                  Univerziteta u Zenici, IT i developer u kompaniji Almy d.o.o.
+                  te part time developer u studiju Sirius (sirius.ba). Pobjednik
+                  međunarodnog takmičenja &quot;Poslovni izazov Zapadnog Balkana
+                  2024&quot; u Poreču i državnog STEM takmičenja &quot;Škola
                   budućnosti&quot; u izradi i programiranju Hexapod robota.
-                  Spajam stručna znanja iz full-stack web arhitekture (Next.js,
-                  React, Node.js, TypeScript), relacionih baza podataka (SQL) i
-                  mrežnog inženjeringa (Cisco Packet Tracer) sa praktičnim radom
-                  na održavanju korporativnih IT sistema. Usmjeren na stabilnu
-                  sistemsku arhitekturu, čisti kod i rješavanje kompleksnih
-                  inženjerskih izazova.
+                  Bavim se razvojem web stranica i aplikacija (Next.js, React,
+                  Node.js, TypeScript, SQL), SEO optimizacijom, ugradnjom
+                  analitike i održavanjem IT sistema.
                 </p>
               </div>
 
@@ -183,33 +179,88 @@ export default function AboutPage() {
                       WORK EXPERIENCE &amp; PROJECTS
                     </h3>
                     <div className="relative border-l-2 border-[#3a492f]/35 ml-2 pl-5 space-y-6">
+                      {/* Posao 0 - Sirius */}
+                      <div className="relative">
+                        <div className="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-[#3a492f] border-2 border-[#3a492f]" />
+                        <div className="flex flex-wrap items-baseline justify-between gap-1">
+                          <h4 className="text-sm font-bold text-zinc-900">
+                            Developer
+                          </h4>
+                          <a
+                            href="https://sirius.ba"
+                            target="_blank"
+                            rel="noreferrer"
+                            className="text-xs font-semibold text-[#3a492f] hover:underline"
+                          >
+                            Sirius (Part time)
+                          </a>
+                        </div>
+                        <p className="text-xs text-[#526643] font-mono mt-0.5 mb-2">
+                          Od 01.11.2026. • Trenutno
+                        </p>
+                        <ul className="text-xs text-zinc-600 space-y-1 list-disc list-inside leading-relaxed">
+                          <li>
+                            Izrada stranice{" "}
+                            <span className="font-medium text-zinc-800">
+                              sirius.ba
+                            </span>{" "}
+                            od nule i kooperacija na projektima{" "}
+                            <span className="font-medium text-zinc-800">
+                              blacklion.ba
+                            </span>
+                            ,{" "}
+                            <span className="font-medium text-zinc-800">
+                              almygradnja.ba
+                            </span>{" "}
+                            i{" "}
+                            <span className="font-medium text-zinc-800">
+                              advokatbegic.ba
+                            </span>
+                            .
+                          </li>
+                          <li>
+                            Tehnički SEO, Google Search Console indeksiranje,
+                            ugradnja Google Analytics analitike i optimizacija.
+                          </li>
+                          <li>
+                            Kostimizacija, održavanje i razvoj web rješenja.
+                          </li>
+                        </ul>
+                      </div>
+
                       {/* Posao 1 */}
                       <div className="relative">
                         <div className="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-white border-2 border-[#3a492f]" />
                         <div className="flex flex-wrap items-baseline justify-between gap-1">
                           <h4 className="text-sm font-bold text-zinc-900">
-                            IT &amp; Developer
+                            IT i Developer
                           </h4>
                           <span className="text-xs font-semibold text-[#3a492f]">
-                            Almy d.o.o. (Part-time)
+                            Almy d.o.o. (Part time)
                           </span>
                         </div>
                         <p className="text-xs text-[#526643] font-mono mt-0.5 mb-2">
-                          2026 - Trenutno
+                          Od 2026. • Trenutno
                         </p>
                         <ul className="text-xs text-zinc-600 space-y-1 list-disc list-inside leading-relaxed">
                           <li>
-                            Administracija, dijagnostika i održavanje
-                            računarske opreme, mrežne infrastrukture i
-                            hardverskih sistema kompanije.
+                            Održavanje računarske opreme i hardverskih sistema
+                            kompanije.
                           </li>
                           <li>
-                            Razvoj, prilagođavanje i podrška internim
-                            softverskim rješenjima i radnim bazama podataka.
+                            Izrada i održavanje web stranica grupacije (
+                            <span className="font-medium text-zinc-800">
+                              blacklion.ba
+                            </span>
+                            ,{" "}
+                            <span className="font-medium text-zinc-800">
+                              almygradnja.ba
+                            </span>
+                            ) te internih softverskih alata.
                           </li>
                           <li>
-                            Otklanjanje tehničkih i mrežnih zastoja te
-                            operativna tehnička podrška timovima.
+                            Tehnička podrška i rješavanje svakodnevnih IT
+                            zahtjeva.
                           </li>
                         </ul>
                       </div>
@@ -219,36 +270,34 @@ export default function AboutPage() {
                         <div className="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-white border-2 border-[#3a492f]" />
                         <div className="flex flex-wrap items-baseline justify-between gap-1">
                           <h4 className="text-sm font-bold text-zinc-900">
-                            Full-Stack &amp; Systems Developer
+                            Full Stack Developer
                           </h4>
                           <span className="text-xs font-medium text-zinc-500">
-                            Samostalni &amp; Inženjerski projekti
+                            Samostalni projekti
                           </span>
                         </div>
                         <p className="text-xs text-[#526643] font-mono mt-0.5 mb-2">
-                          2025 - Trenutno
+                          Od 2025. • Trenutno
                         </p>
                         <ul className="text-xs text-zinc-600 space-y-1 list-disc list-inside leading-relaxed">
                           <li>
                             <span className="font-medium text-zinc-800">
                               Hardware Hub
                             </span>
-                            : Full-stack platforma za PC komponente sa live
-                            provjerom kompatibilnosti (Next.js, TypeScript, SQL).
-                          </li>
-                          <li>
-                            <span className="font-medium text-zinc-800">
-                              Mrežna Fabrika
-                            </span>
-                            : Projektovanje i simulacija višespratne industrijske
-                            mreže u Cisco Packet Tracer-u (VLAN, ACL, IoT).
+                            : Web platforma za PC komponente sa provjerom
+                            kompatibilnosti (Next.js, TypeScript).
                           </li>
                           <li>
                             <span className="font-medium text-zinc-800">
                               SupportDesk
                             </span>
-                            : Desktop/web ticketing sistem za tehničku podršku
-                            (C#).
+                            : Desktop ticketing aplikacija za IT podršku (C#).
+                          </li>
+                          <li>
+                            <span className="font-medium text-zinc-800">
+                              Smart TV Kiosk &amp; TimeCalculator
+                            </span>
+                            : Web alati za svakodnevnu primjenu.
                           </li>
                         </ul>
                       </div>
@@ -258,14 +307,14 @@ export default function AboutPage() {
                         <div className="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-white border-2 border-[#3a492f]" />
                         <div className="flex flex-wrap items-baseline justify-between gap-1">
                           <h4 className="text-sm font-bold text-zinc-900">
-                            1. Mjesto – STEM Robotika &amp; Hexapod
+                            1. Mjesto: STEM Robotika i Hexapod
                           </h4>
                           <span className="text-xs font-semibold text-zinc-600">
                             Škola Budućnosti (Sarajevo)
                           </span>
                         </div>
                         <p className="text-xs text-[#526643] font-mono mt-0.5 mb-2">
-                          2024 • Pobjednik takmičenja
+                          2024. • Pobjednik takmičenja
                         </p>
                         <ul className="text-xs text-zinc-600 space-y-1 list-disc list-inside leading-relaxed">
                           <li>
@@ -273,16 +322,12 @@ export default function AboutPage() {
                             <span className="font-semibold text-zinc-800">
                               1. mjesto
                             </span>{" "}
-                            na takmičenju u izradi, mehatronici i programiranju
-                            šestonogog (Hexapod) robota.
+                            na takmičenju u izradi i programiranju Hexapod
+                            robota.
                           </li>
                           <li>
-                            Programiranje kinematike kretanja, balansiranja,
-                            senzorske logike i autonomnog savladavanja prepreka.
-                          </li>
-                          <li>
-                            Dizajn kontrolnih algoritama, timski inženjerski rad
-                            i prezentacija pred stručnim žirijem.
+                            Programiranje kretanja, senzorske logike i
+                            autonomnog savladavanja prepreka.
                           </li>
                         </ul>
                       </div>
@@ -306,7 +351,7 @@ export default function AboutPage() {
                           Politehnički fakultet, Univerzitet u Zenici (PTF)
                         </p>
                         <p className="text-xs text-[#526643] font-mono mt-0.5">
-                          2025 - 2028
+                          2025. do 2028.
                         </p>
                       </div>
                       <div>
@@ -333,7 +378,7 @@ export default function AboutPage() {
                         <Trophy size={16} className="text-[#3a492f] shrink-0 mt-0.5" />
                         <div>
                           <div className="font-bold text-zinc-900">
-                            1. Mjesto – Poslovni izazov Zapadnog Balkana 2024
+                            1. Mjesto: Poslovni izazov Zapadnog Balkana 2024
                           </div>
                           <div className="text-zinc-600">
                             Poreč, Hrvatska (Međunarodno finale, 80 takmičara iz 4 države).
@@ -345,7 +390,7 @@ export default function AboutPage() {
                         <Trophy size={16} className="text-[#3a492f] shrink-0 mt-0.5" />
                         <div>
                           <div className="font-bold text-zinc-900">
-                            1. Mjesto – STEMI Hexapod Robotika (2024)
+                            1. Mjesto: STEMI Hexapod Robotika (2024)
                           </div>
                           <div className="text-zinc-600">
                             Projekat Škola budućnosti, STEM Sarajevo.
@@ -363,7 +408,7 @@ export default function AboutPage() {
                     <div className="space-y-2 text-xs text-zinc-700">
                       <div>
                         <span className="font-semibold text-zinc-900">
-                          Full-Stack:
+                          Web Razvoj:
                         </span>{" "}
                         React, Next.js, Node.js, TypeScript, Tailwind CSS
                       </div>
@@ -371,13 +416,13 @@ export default function AboutPage() {
                         <span className="font-semibold text-zinc-900">
                           Jezici:
                         </span>{" "}
-                        C++, C#, JavaScript, TypeScript, PHP, Lua, SQL
+                        C++, C#, JavaScript, TypeScript, PHP, SQL
                       </div>
                       <div>
                         <span className="font-semibold text-zinc-900">
-                          Mreže &amp; Hardver:
+                          SEO i Analitika:
                         </span>{" "}
-                        Cisco Packet Tracer, IoT, VLAN, Routing, Servis PC
+                        Tehnički SEO, Google Search Console, Google Analytics
                       </div>
                     </div>
                   </div>
@@ -404,16 +449,16 @@ export default function AboutPage() {
               {/* Footer */}
               <div className="pt-4 border-t border-zinc-200 flex flex-wrap items-center justify-between gap-4">
                 <div className="text-xs text-zinc-500">
-                  Ažurirano: 2026 • Dostupno za profesionalne angažmane, saradnje i prakse
+                  Ažurirano: Novembar 2026 • Dostupno za saradnje i projekte
                 </div>
                 <div className="flex items-center gap-3">
-                  <a
+                  <Link
                     href="/#kontakt"
                     className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-[#3a492f] text-white hover:bg-[#485b3b] transition-colors"
                   >
                     <Mail size={13} />
                     <span>Pošalji poruku</span>
-                  </a>
+                  </Link>
                   <a
                     href="https://www.linkedin.com/in/jusuf-skopljak-81647338a"
                     target="_blank"

@@ -1,11 +1,1 @@
-{
-  "version": 4,
-  "routes": {},
-  "dynamicRoutes": {},
-  "notFoundRoutes": [],
-  "preview": {
-    "previewModeId": "02f9bcc6d9c733453aad1e090bbf117d",
-    "previewModeSigningKey": "d1686da402a8bb901aae9d145872945e1d3a7e382e022420e120e3763f42085f",
-    "previewModeEncryptionKey": "041b3b87ff81c89a841a5a742cb644b1f1e801f240a0186398a3063a3c0c99e0"
-  }
-}
+{"version":4,"routes":{"/projects/blacklion-ba":{},"/projects/almygradnja-ba":{},"/projects/advokatbegic-ba":{},"/projects/sirius-ba":{},"/projects/hardware-hub":{},"/projects/smart-tv-kiosk":{},"/projects/network-infrastructure":{},"/projects/qbox-pickpocket":{},"/projects/supportdesk-app":{},"/projects/time-calculator":{}},"dynamicRoutes":{"/projects/[id]":{"dataRoute":null,"dataRouteRegex":null,"fallback":null,"fallbackRevalidate":false,"fallbackSourceRoute":"/projects/[id]","routeRegex":"^\\/projects\\/([^/]+?)(?:\\/)?$","allowHeader":[]}},"notFoundRoutes":[],"preview":{"previewModeId":"08cbe8bc1911b03fb963a05730287f9f","previewModeSigningKey":"ee4d813f9014223887578004074dfbc29d4bc79e6cf507d1d5bae25ac0a1847a","previewModeEncryptionKey":"6227364cded9b1e0d67dbd7fdf0aeceef4c77d86161869a31f3798a99ea84442"}}
